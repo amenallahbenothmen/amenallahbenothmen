@@ -1,13 +1,33 @@
-# 💫 About Me:
-Hi there! 👋<br>I'm Amenallah, a final-year engineering student at SUP'COM (Higher School of Communication of Tunis), specializing in data science. Here's a snapshot of my expertise:<br><br>📊 Data Visualization – Crafting insightful visualizations for data-driven decision-making.<br>🛠️ Model Development – Building and fine-tuning models to tackle complex problems.<br>🤖 Machine Learning & Deep Learning – Applying advanced algorithms and neural networks to unlock AI potential.<br>🌐 Exploring Large Language Models (LLMs) – Currently enhancing my AI skills with the latest in NLP and generative models.<br>Feel free to browse my repositories to see my work in action!
+<!-- Owner: Amen Allah Ben Othmen. Last reviewed: 2026-12. Review on: role change, new public project, job search. -->
 
+# Amen Allah Ben Othmen
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/amen-allah-ben-othmen-662b78274) 
+LLM Engineer building real-time voice agents, RAG pipelines and multi-agent systems, from the model to production.
+Telecommunications engineer (SUP'COM, 2025), based in Doha, Qatar.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=amenallahbenothmen&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=amenallahbenothmen&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+## Now (December 2026)
 
+LLM Engineer at **Audiuma** (remote). I build a real-time voice support platform: LLM agents answering live phone calls over Asterisk/SIP,
+running on OpenAI Realtime, Gemini Live and xAI Grok, with a pgvector RAG pipeline and an LLM copilot that turns business requirements
+into conversational workflows. This work is private; the repositories below are my public projects.
+
+## Selected projects
+
+- **[aws-end-to-end-ml-pipeline](https://github.com/amenallahbenothmen/aws-end-to-end-ml-pipeline)** - real-time electricity consumption forecasting: AWS Kinesis → Lambda → S3, XGBoost, live Grafana dashboards.
+- **[BTC_PRICE_PREDICTION_MODEL](https://github.com/amenallahbenothmen/BTC_PRICE_PREDICTION_MODEL)** - Bitcoin price forecasting with a bidirectional LSTM (TensorFlow); MLflow tracking, DVC versioning, Flask API in Docker.
+- **[Indeed-Application-Letter-Generator](https://github.com/amenallahbenothmen/Indeed-Application-Letter-Generator)** - LLM app (LangChain, Llama 3.1 via Groq, ChromaDB) that matches a job posting to a GitHub portfolio and drafts the application letter.
+- **[kidney-disease-classification](https://github.com/amenallahbenothmen/kidney-disease-classification-project-deep-learning-mlflow-project)** - CT-scan classification with VGG16 transfer learning; 4-stage DVC pipeline, MLflow on DagsHub, Flask app on AWS.
+
+Earlier work: AI Engineer intern at Sabeel Tech (LangGraph multi-agent system and agentic GraphRAG for ESG/Shariah assessment of companies),
+and AI intern at Omnilink (real-time attendance tracking and emotion detection).
+
+## Stack
+
+**LLM & GenAI:** LangChain, LangGraph, RAG / GraphRAG, MCP, Hugging Face, LoRA, LangSmith, RAGAS, DeepEval
+**Voice & telecom:** OpenAI Realtime, Gemini Live, STT/TTS, speech-to-speech, Asterisk, SIP
+**ML & CV:** PyTorch, TensorFlow, scikit-learn, XGBoost, OpenCV, YOLO
+**Backend & infra:** Python, TypeScript, Node.js, Bun, Hono, FastAPI, PostgreSQL, pgvector, Redis, Docker, AWS, MLflow, DVC
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/amenallahbenothmen)
