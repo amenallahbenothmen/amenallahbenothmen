@@ -2,7 +2,7 @@
 
 # Amen Allah Ben Othmen
 
-LLM Engineer building real-time voice agents, RAG pipelines and multi-agent systems, from the model to production.
+LLM Engineer building real-time voice agents, RAG pipelines and multi-agent systems, from the model to production.<br>
 Telecommunications engineer (SUP'COM, 2025), based in Doha, Qatar.
 
 ## Now (December 2026)
@@ -23,10 +23,10 @@ and AI intern at Omnilink (real-time attendance tracking and emotion detection).
 
 ## Stack
 
-**LLM & GenAI:** LangChain, LangGraph, RAG / GraphRAG, MCP, Hugging Face, LoRA, LangSmith, RAGAS, DeepEval
-**Voice & telecom:** OpenAI Realtime, Gemini Live, STT/TTS, speech-to-speech, Asterisk, SIP
-**ML & CV:** PyTorch, TensorFlow, scikit-learn, XGBoost, OpenCV, YOLO
-**Backend & infra:** Python, TypeScript, Node.js, Bun, Hono, FastAPI, PostgreSQL, pgvector, Redis, Docker, AWS, MLflow, DVC
+- **LLM & GenAI:** LangChain, LangGraph, RAG / GraphRAG, MCP, Hugging Face, LoRA, LangSmith, RAGAS, DeepEval
+- **Voice & telecom:** OpenAI Realtime, Gemini Live, STT/TTS, speech-to-speech, Asterisk, SIP
+- **ML & CV:** PyTorch, TensorFlow, scikit-learn, XGBoost, OpenCV, YOLO
+- **Backend & infra:** Python, TypeScript, Node.js, Bun, Hono, FastAPI, PostgreSQL, pgvector, Redis, Docker, AWS, MLflow, DVC
 
 ## Contact
 
