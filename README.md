@@ -5,7 +5,7 @@
 LLM Engineer building real-time voice agents, RAG pipelines and multi-agent systems, from the model to production.<br>
 Telecommunications engineer (SUP'COM, 2025), based in Doha, Qatar.
 
-## Now (December 2026)
+## Now 
 
 LLM Engineer at **Audiuma** (remote). I build a real-time voice support platform: LLM agents answering live phone calls over Asterisk/SIP,
 running on OpenAI Realtime, Gemini Live and xAI Grok, with a pgvector RAG pipeline and an LLM copilot that turns business requirements
